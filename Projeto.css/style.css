@@ -5,44 +5,11 @@
     box-sizing: border-box; /* Inclui padding e borda no tamanho total do elemento */
 }
 
-/* Configurações gerais do HTML */
-html {
-    scroll-behavior: smooth; /* Faz a rolagem da página ser suave */
+header {
+    h1{
+        font-family: Arial, Helvetica, sans-serif;
+    }
 }
-
-header{
-    text-align: center;
-}
-/* Configurações gerais do corpo da página */
-body {
-    min-height: 100vh; /* Garante altura mínima igual à altura da tela */
-    font-family: Arial, sans-serif; /* Define a fonte padrão */
-    line-height: 1.5; /* Define o espaçamento entre as linhas do texto */
-}
-
-/* Configurações das imagens */
-img {
-    max-width: 100%; /* Impede que a imagem ultrapasse o elemento pai */
-    height: auto; /* Mantém a proporção original da imagem */
-    display: block; /* Remove espaços indesejados abaixo da imagem */
-}
-
-/* Configurações dos links */
-a {
-    text-decoration: none; /* Remove o sublinhado dos links */
-    color: inherit; /* Faz o link herdar a cor do elemento pai */
-}
-
-/* Remove os marcadores das listas */
-ul, ol {
-    list-style: none; /* Remove bolinhas e numeração das listas */
-}
-
-/* Padroniza a fonte dos campos e botões */
-button, input, textarea, select {
-    font: inherit; /* Herda a fonte definida no elemento pai */
-}
-
 
 /* CELULAR: telas de até 480px */
 @media (max-width: 480px) {
