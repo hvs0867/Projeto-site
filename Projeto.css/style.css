@@ -5,10 +5,61 @@
     box-sizing: border-box; /* Inclui padding e borda no tamanho total do elemento */
 }
 
+body {
+    background: #f6f8f7;
+
+}
+
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 2%;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 2%;
+    color: #777f88;
+}
+
+
 header {
-    h1{
+
+    h1 {
         font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 2%;
     }
+
+   
+}
+
+
+.card{
+
+}
+
+
+
+.paginacao {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Espaço entre as bolinhas */
+}
+
+.bolinha {
+  width: 8px;
+  height: 8px;
+  background-color: #d3d3d3; /* Cor cinza para as inativas */
+  border-radius: 50%; /* Deixa redondo */
+  transition: all 0.3s ease; /* Animação suave ao trocar */
+}
+
+.bolinha.ativa {
+  width: 24px; /* Largura maior para a ativa */
+  background-color: #109b6e; /* Cor verde */
+  border-radius: 10px; /* Arredonda as pontas em formato de pílula */
 }
 
 /* CELULAR: telas de até 480px */
