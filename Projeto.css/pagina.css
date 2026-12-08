@@ -14,33 +14,30 @@ body {
     min-height: 100vh;
 }
 
-/* ÁREA PRINCIPAL */
+/* PÁGINA PRINCIPAL */
 
 .pagina {
+    width: 100%;
     min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px 16px;
+    padding: 0;
 }
 
-/* CARTÃO */
+/* ÁREA DE CONTEÚDO */
 
 .cartao {
     width: 100%;
-    max-width: 510px;
-    min-height: calc(100vh - 40px);
+    max-width: none;
+    min-height: 100vh;
 
-    padding: 30px 24px 22px;
+    padding: 35px 8%;
 
-    background-color: #f5faf8;
-    border: 2px solid #d4e8e1;
-    border-radius: 38px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
 
     display: flex;
     flex-direction: column;
-
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
 }
 
 /* CABEÇALHO */
@@ -50,7 +47,7 @@ body {
     align-items: center;
     justify-content: center;
     position: relative;
-    margin-bottom: 48px;
+    margin-bottom: 55px;
 }
 
 .cabecalho h2 {
@@ -77,7 +74,6 @@ body {
 .voltar svg {
     width: 27px;
     height: 27px;
-
     fill: none;
     stroke: currentColor;
     stroke-width: 2.3;
@@ -88,7 +84,7 @@ body {
 /* ETAPA E PROGRESSO */
 
 .etapa {
-    margin-bottom: 43px;
+    margin-bottom: 45px;
 }
 
 .etapa p {
@@ -115,13 +111,15 @@ body {
 
 .conteudo {
     width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
 }
 
 .conteudo h1 {
     font-size: 32px;
     line-height: 1.25;
     font-weight: 700;
-    margin-bottom: 32px;
+    margin-bottom: 35px;
 }
 
 /* FORMULÁRIO */
@@ -129,14 +127,14 @@ body {
 #formulario {
     display: flex;
     flex-direction: column;
-    flex: 1;
+    width: 100%;
 }
 
 .campo {
     display: flex;
     flex-direction: column;
     width: 100%;
-    margin-bottom: 36px;
+    margin-bottom: 35px;
 }
 
 .campo label {
@@ -148,7 +146,6 @@ body {
 .campo input {
     width: 100%;
     height: 70px;
-
     padding: 0 18px;
 
     border: 2px solid #d7eae4;
@@ -158,7 +155,6 @@ body {
 
     font-family: inherit;
     font-size: 17px;
-
     outline: none;
     transition: 0.2s;
 }
@@ -171,7 +167,7 @@ body {
     border-color: #12ae91;
 }
 
-/* CAMPO DE AJUDA */
+/* AJUDA */
 
 .label-ajuda {
     display: flex;
@@ -200,22 +196,21 @@ body {
     cursor: help;
 }
 
-/* MENSAGEM DE ERRO */
+/* ERROS */
 
 .mensagem-erro {
     color: #c0392b;
     font-size: 14px;
     margin-bottom: 12px;
-    min-height: 0;
 }
 
 /* BOTÃO */
 
 .botao-continuar {
     width: 100%;
-    height: 73px;
+    height: 70px;
 
-    margin-top: auto;
+    margin-top: 10px;
 
     border: none;
     border-radius: 12px;
@@ -238,37 +233,26 @@ body {
     transform: scale(0.98);
 }
 
-/* TABLETS */
+/* TABLET */
 
 @media (max-width: 768px) {
 
     .cartao {
-        max-width: 510px;
-        padding: 28px 22px 20px;
+        padding: 30px 5%;
     }
 
     .conteudo h1 {
         font-size: 29px;
     }
 
-    .campo {
-        margin-bottom: 30px;
-    }
-
 }
 
-/* CELULARES */
+/* CELULAR */
 
 @media (max-width: 480px) {
 
-    .pagina {
-        padding: 12px;
-    }
-
     .cartao {
-        min-height: calc(100dvh - 24px);
-        padding: 25px 18px 18px;
-        border-radius: 30px;
+        padding: 25px 20px;
     }
 
     .cabecalho {
@@ -280,11 +264,7 @@ body {
     }
 
     .etapa {
-        margin-bottom: 40px;
-    }
-
-    .etapa p {
-        font-size: 16px;
+        margin-bottom: 38px;
     }
 
     .conteudo h1 {
@@ -297,7 +277,7 @@ body {
     }
 
     .campo {
-        margin-bottom: 32px;
+        margin-bottom: 30px;
     }
 
     .campo label {
@@ -305,13 +285,13 @@ body {
     }
 
     .campo input {
-        height: 65px;
+        height: 62px;
         font-size: 16px;
     }
 
     .botao-continuar {
-        height: 70px;
-        font-size: 19px;
+        height: 65px;
+        font-size: 18px;
     }
 
 }
