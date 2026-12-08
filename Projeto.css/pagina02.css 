@@ -1,159 +1,157 @@
 
-/* CARTÃO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-.cartao {
-    background-color: #fbfdfc;
-    width: 74%;
-    max-width: 510px;
-    height: 75vh;
-    min-height: 650px;
-    max-height: calc(100dvh - 170px);
-
-    margin: 13vh auto 0;
-
-    border: 2px solid #d7ebe5;
-    border-radius: 40px;
-
-    padding: 45px 22px 22px;
-
-    display: flex;
-    flex-direction: column;
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f8f6;
+    min-height: 100vh;
+    color: #202b27;
+    padding-bottom: 110px;
 }
 
 /* CABEÇALHO */
 
-.cabecalho {
+.topo {
+    width: 100%;
+    height: 75px;
     display: flex;
-    justify-content: center;
     align-items: center;
-    position: relative;
-    margin-bottom: 65px;
-}
-
-.cabecalho h2 {
-    font-size: 21px;
-    font-weight: 600;
+    gap: 20px;
+    padding: 0 8%;
+    background-color: #ffffff;
 }
 
 .voltar {
-    position: absolute;
-    left: 0;
     font-size: 30px;
     cursor: pointer;
 }
 
-/* CONTEÚDO */
-
-.conteudo {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
+.topo h2 {
+    font-size: 20px;
+    font-weight: 600;
 }
 
-.etapa {
-    font-size: 18px;
-    margin-bottom: 15px;
-}
-
-/* PROGRESSO */
+/* BARRA DE PROGRESSO */
 
 .progresso {
     width: 100%;
-    height: 11px;
-    background-color: #c9e9e1;
-    border-radius: 20px;
-    margin-bottom: 45px;
-    overflow: hidden;
+    height: 5px;
+    background-color: #dce8e2;
 }
 
-.progresso-atual {
-    width: 33.33%;
+.progresso-preenchido {
+    width: 25%;
     height: 100%;
-    background-color: #10b99d;
-    border-radius: 20px;
+    background-color: #16845b;
 }
 
-/* TÍTULO */
+/* CONTEÚDO PRINCIPAL */
+
+.cartao {
+    width: 100%;
+    max-width: none;
+    min-height: calc(100vh - 80px);
+
+    margin: 0;
+    padding: 65px 8%;
+
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.conteudo {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
 
 .conteudo h1 {
-    font-size: 34px;
+    font-size: 36px;
     line-height: 1.3;
-    margin-bottom: 35px;
-    font-weight: 700;
+    margin-bottom: 45px;
+    color: #183d30;
 }
 
-/* FORMULÁRIO */
-
-form {
-    width: 100%;
-    min-width: 0;
-}
+/* CAMPOS DO FORMULÁRIO */
 
 .campo {
     display: flex;
     flex-direction: column;
-    margin-bottom: 35px;
+    margin-bottom: 28px;
+    width: 100%;
 }
 
 .campo label {
-    font-size: 18px;
-    line-height: 1.4;
-    margin-bottom: 13px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
 }
 
 .campo input {
     width: 100%;
-    max-width: 100%;
-    min-width: 0;
-    height: 70px;
-    border: 2px solid #d9eee8;
-    border-radius: 12px;
-    padding: 15px;
-    font-size: 18px;
-    background-color: #f9fcfb;
-    outline: none;
-    box-sizing: border-box;
-}
+    height: 58px;
+    padding: 0 18px;
 
-.campo input::placeholder {
-    color: #b8bec0;
+    border: 1px solid #cbd8d1;
+    border-radius: 10px;
+
+    background-color: #ffffff;
+    font-size: 16px;
+    outline: none;
 }
 
 .campo input:focus {
-    border-color: #10b99d;
+    border-color: #16845b;
 }
 
-/* AJUDA */
+/* ÍCONE DE AJUDA */
 
 .ajuda {
-    float: right;
-    border: 2px solid #69c8b4;
-    color: #43b69e;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 19px;
+    height: 19px;
+    margin-left: 5px;
+
+    border: 1px solid #16845b;
     border-radius: 50%;
-    width: 21px;
-    height: 21px;
-    text-align: center;
-    font-size: 14px;
-    font-weight: bold;
+
+    color: #16845b;
+    font-size: 12px;
 }
 
 /* BOTÃO */
 
 form button {
-    margin-top: auto;
     width: 100%;
-    height: 73px;
-    background-color: #10b99d;
-    color: white;
+    height: 58px;
+    margin-top: 10px;
+
     border: none;
-    border-radius: 12px;
-    font-size: 21px;
+    border-radius: 10px;
+
+    background-color: #16845b;
+    color: white;
+
+    font-size: 17px;
     font-weight: bold;
     cursor: pointer;
+
+    transition: 0.3s;
 }
 
 form button:hover {
-    background-color: #0ca88f;
+    background-color: #106b49;
 }
 
 /* MENU INFERIOR */
@@ -164,68 +162,99 @@ form button:hover {
     left: 0;
 
     width: 100%;
-    height: 90px;
+    height: 85px;
 
-    background-color: #17181e;
+    background-color: #17251f;
+    color: white;
 
     display: flex;
-    justify-content: space-around;
     align-items: center;
+    justify-content: space-around;
 
-    color: #92929e;
+    z-index: 10;
 }
 
-.opcao {
+.item-menu {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;
+    gap: 5px;
 
-    font-size: 14px;
+    cursor: pointer;
 }
 
-.icone {
-    font-size: 30px;
+.item-menu span {
+    font-size: 23px;
 }
 
-.opcao.ativa {
-    color: white;
+.item-menu p {
+    font-size: 12px;
 }
 
-.opcao.ativa .icone {
-    background-color: #193653;
-    color: #79baff;
-    padding: 3px 25px;
-    border-radius: 30px;
-}
+/* TABLETS */
 
-/* CELULARES MENORES */
+@media (max-width: 768px) {
 
-@media (max-width: 400px) {
-
-    .cartao {
-        width: 82%;
-        padding: 35px 17px 18px;
+    .topo {
+        padding: 0 25px;
     }
 
-    .cabecalho h2 {
-        font-size: 17px;
+    .cartao {
+        padding: 45px 35px;
     }
 
     .conteudo h1 {
-        font-size: 27px;
+        font-size: 30px;
+        margin-bottom: 35px;
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 480px) {
+
+    .topo {
+        height: 65px;
+        padding: 0 20px;
+    }
+
+    .topo h2 {
+        font-size: 17px;
+    }
+
+    .cartao {
+        padding: 35px 20px;
+    }
+
+    .conteudo h1 {
+        font-size: 25px;
+        margin-bottom: 30px;
     }
 
     .campo label {
-        font-size: 16px;
+        font-size: 14px;
     }
 
     .campo input {
-        height: 60px;
-        font-size: 16px;
+        height: 53px;
+        font-size: 14px;
     }
 
     form button {
-        height: 65px;
+        height: 53px;
     }
+
+    .menu {
+        height: 75px;
+    }
+
+    .item-menu span {
+        font-size: 21px;
+    }
+
+    .item-menu p {
+        font-size: 11px;
+    }
+
 }
