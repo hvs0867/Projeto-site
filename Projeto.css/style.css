@@ -1,26 +1,26 @@
     /* RESET CSS: remove os padrões do navegador */
 * {
-    margin: 0; /* Remove as margens externas de todos os elementos */
+    margin: 0 auto; /* Remove as margens externas de todos os elementos */
     padding: 0; /* Remove os espaçamentos internos */
     box-sizing: border-box; /* Inclui padding e borda no tamanho total do elemento */
 }
 
 body {
-    background: #f6f8f7;
+    background: #dedede;
 
 }
 
 h2 {
     font-family: Arial, Helvetica, sans-serif;
     text-align: center;
-    margin-top: 2%;
+    gap: 12px;
 }
 
 p {
     font-family: Arial, Helvetica, sans-serif;
     text-align: center;
-    margin-top: 2%;
-    color: #777f88;
+    gap: 12px;
+    color: #494A49;
 }
 
 
@@ -29,20 +29,40 @@ header {
     h1 {
         font-family: Arial, Helvetica, sans-serif;
     text-align: center;
-    margin-top: 2%;
+    gap: 8px;
     }
 
    
 }
 
 
+
 .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    border: 1px solid white;
+    width: 90%;
+    max-width: 420px;
+    border-radius: 8px;
+    margin-top: 4%;
+    padding: 20px;
+    gap: 8px;
+}
+
+.card img { 
+    width: 48px;
+    height: 48px;
+    padding: 12px;
+    background-color: #ccefe8; 
+    border-radius: 50%; 
 }
 
 .paginacao {
   display: flex;
-  align-items: center;
-  gap: 8px; /* Espaço entre as bolinhas */
+  justify-content: center;
+  margin-top: 22px;
 }
 
 .bolinha {
