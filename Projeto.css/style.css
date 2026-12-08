@@ -1,6 +1,6 @@
     /* RESET CSS: remove os padrões do navegador */
 * {
-    margin: 0 auto; /* Remove as margens externas de todos os elementos */
+    margin: 0; /* Remove as margens externas de todos os elementos */
     padding: 0; /* Remove os espaçamentos internos */
     box-sizing: border-box; /* Inclui padding e borda no tamanho total do elemento */
 }
@@ -11,13 +11,13 @@ body {
 }
 
 h2 {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Montserrat, Helvetica, sans-serif;
     text-align: center;
-    gap: 12px;
+    margin-top: 28px;
 }
 
 p {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Montserrat, Helvetica, sans-serif;
     text-align: center;
     gap: 12px;
     color: #494A49;
@@ -27,9 +27,12 @@ p {
 header {
 
     h1 {
-        font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    gap: 8px;
+        font-family: Montserrat, Helvetica, sans-serif;
+        text-align: center;
+        margin-top: 18px;
+        font-size: 40px;
+        
+
     }
 
    
@@ -46,9 +49,10 @@ header {
     width: 90%;
     max-width: 420px;
     border-radius: 8px;
-    margin-top: 4%;
+    margin: 16px auto 0;
     padding: 20px;
     gap: 8px;
+    transition: 0,3s;
 }
 
 .card img { 
@@ -59,9 +63,19 @@ header {
     border-radius: 50%; 
 }
 
+a {
+    color: black;
+    text-decoration: none;
+}
+
+.card:hover {
+    border-color: #A2C0BA;
+}
+
 .paginacao {
   display: flex;
   justify-content: center;
+  gap: 12px;
   margin-top: 22px;
 }
 
