@@ -1,13 +1,84 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Planeje seu futuro</title>
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/componentes.css">
 </head>
 <body>
-    <h1>Planeje seu futuro</h1>
 
-    <p>Etapa 1 de 3</p>
+    <main class="cartao">
+
+        <header class="cabecalho">
+            <span class="voltar">←</span>
+            <h2>Planeje seu futuro</h2>
+        </header>
+
+        <section class="conteudo">
+
+            <p class="etapa">Etapa 1 de 3</p>
+
+            <div class="progresso">
+                <div class="progresso-atual"></div>
+            </div>
+
+            <h1>Para começar, precisamos te conhecer melhor.</h1>
+
+            <form>
+
+                <div class="campo">
+                    <label>Quantos anos você tem hoje?</label>
+                    <input type="number" placeholder="Ex: 35">
+                </div>
+
+                <div class="campo">
+                    <label>
+                        Há quanto tempo você contribui?
+                        <span class="ajuda">?</span>
+                    </label>
+                    <input type="number" placeholder="Ex: 10">
+                </div>
+
+                <div class="campo">
+                    <label>Quanto você gostaria de receber por mês no futuro?</label>
+                    <input type="text" placeholder="R$ Ex: 5.000,00">
+                </div>
+
+                <button type="button">Continuar</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <nav class="menu">
+
+        <div class="opcao ativa">
+            <span class="icone">⌂</span>
+            <p>Home</p>
+        </div>
+
+        <div class="opcao">
+            <span class="icone">▱</span>
+            <p>Inbox</p>
+        </div>
+
+        <div class="opcao">
+            <span class="icone">⚯</span>
+            <p>Explorar</p>
+        </div>
+
+        <div class="opcao">
+            <span class="icone">♧</span>
+            <p>Copilot</p>
+        </div>
+
+    </nav>
+
 </body>
 </html>
