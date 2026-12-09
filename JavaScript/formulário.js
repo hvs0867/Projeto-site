@@ -6,6 +6,7 @@ const contribuicao = document.getElementById("contribuicao");
 const valor = document.getElementById("valor");
 
 const mensagemErro = document.getElementById("mensagem-erro");
+const sonho = new URLSearchParams(window.location.search).get("sonho") || "tranquilo";
 
 // FORMATAR VALOR EM REAIS
 
@@ -68,15 +69,13 @@ formulario.addEventListener("submit", function (event) {
     }
 
     const dados = {
-
+        sonho,
         idade: idadeValor,
         contribuicao: contribuicaoValor,
         valorMensal: Number(valorDigitado) / 100
-
     };
 
-    console.log("Dados do formulário:", dados);
-
-    alert("Tudo certo! Seus dados foram preenchidos com sucesso.");
+    sessionStorage.setItem("meuFuturoDados", JSON.stringify(dados));
+    window.location.href = "resultado.html";
 
 });
