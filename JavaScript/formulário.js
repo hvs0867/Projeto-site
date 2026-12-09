@@ -47,9 +47,13 @@ formulario.addEventListener("submit", function (event) {
 
     }
 
-    if (idadeValor < 1 || idadeValor > 120) {
+    if (idadeValor < 18 || idadeValor > 120) {
 
-        mensagemErro.textContent = "Informe uma idade válida.";
+        if (idadeValor < 18) {
+            mensagemErro.textContent = "A idade mínima é 18 anos.";
+        } else {
+            mensagemErro.textContent = "Informe uma idade válida.";
+        }
         idade.focus();
         return;
 
