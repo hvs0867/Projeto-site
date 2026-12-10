@@ -259,6 +259,87 @@ body > main > section:last-child {
     transform: scale(0.985);
 }
 
+@media (min-width: 481px) and (max-width: 768px) {
+    body > main {
+        padding: 36px clamp(24px, 6vw, 48px);
+    }
+
+    #cabecario h1 {
+        font-size: clamp(28px, 4vw, 36px);
+    }
+
+    .botoes {
+        margin: clamp(32px, 6vh, 56px) 0 24px;
+    }
+
+    #botao button {
+        min-height: 72px;
+        padding: 14px clamp(12px, 2.5vw, 24px);
+        font-size: clamp(16px, 2.4vw, 19px);
+    }
+
+    .campo label h2 {
+        font-size: clamp(18px, 2.8vw, 22px);
+    }
+
+    .campo input {
+        height: 64px;
+    }
+
+    .botao-continuar {
+        min-height: 62px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1280px) {
+    body > main {
+        padding: clamp(40px, 5vw, 68px);
+    }
+
+    .botoes {
+        margin: clamp(36px, 6vh, 64px) 0 28px;
+    }
+
+    #botao button {
+        min-height: clamp(72px, 9vh, 96px);
+    }
+
+    .campo label h2 {
+        font-size: clamp(20px, 2.2vw, 26px);
+    }
+
+    .campo input {
+        height: clamp(64px, 8vh, 78px);
+    }
+
+    .botao-continuar {
+        min-height: 66px;
+    }
+}
+
+@media (min-width: 481px) and (max-height: 700px) {
+    body > main {
+        padding-top: 24px;
+        padding-bottom: 24px;
+    }
+
+    .botoes {
+        margin: 24px 0 20px;
+    }
+
+    #botao button {
+        min-height: 64px;
+    }
+
+    .campo input {
+        height: 60px;
+    }
+
+    .botao-continuar {
+        min-height: 58px;
+    }
+}
+
 @media (max-width: 480px) {
     body {
         background: #f8fbf9;
