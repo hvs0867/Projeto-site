@@ -1,0 +1,303 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    color-scheme: light;
+    --verde: #12ae91;
+    --verde-escuro: #087d69;
+    --verde-claro: #e5f6f1;
+    --fundo: #f3f8f6;
+    --texto: #10201c;
+    --texto-suave: #64716d;
+    --borda: #d7eae4;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    background: var(--fundo);
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body > main {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    flex-direction: column;
+    margin: 0;
+    padding: clamp(36px, 6vw, 88px);
+    background: var(--fundo);
+}
+
+#cabecario {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    gap: 6px;
+    padding: 0 38px;
+    text-align: center;
+}
+
+#cabecario h2 {
+    color: var(--verde-escuro);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+#cabecario h1 {
+    margin-top: 10px;
+    font-size: clamp(30px, 3.5vw, 48px);
+    line-height: 1.2;
+}
+
+.voltar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: grid;
+    width: 36px;
+    height: 36px;
+    place-items: center;
+    border: 1px solid var(--borda);
+    border-radius: 50%;
+    color: var(--texto);
+    text-decoration: none;
+}
+
+.voltar svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 2;
+}
+
+.voltar:focus-visible,
+#botao button:focus-visible,
+.campo input:focus-visible,
+.botao-continuar:focus-visible {
+    outline: 3px solid #74d6c0;
+    outline-offset: 3px;
+}
+
+.paginacao {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.bolinha {
+    width: 8px;
+    height: 8px;
+    border-radius: 99px;
+    background: #c9e8df;
+    transition: width 180ms ease, background-color 180ms ease;
+}
+
+.bolinha.ativa {
+    width: 24px;
+    background: var(--verde);
+}
+
+.botoes {
+    margin: clamp(40px, 8vh, 88px) 0 32px;
+}
+
+body > main > section:last-child {
+    display: flex;
+    flex: 1;
+}
+
+#botao {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 6px;
+    overflow: hidden;
+    border-radius: 18px;
+    background: #d7e2dd;
+}
+
+#botao::before {
+    position: absolute;
+    top: 6px;
+    bottom: 6px;
+    left: 6px;
+    width: calc((100% - 20px) / 2);
+    border: 2px solid var(--verde);
+    border-radius: 14px;
+    background: #ffffff;
+    content: "";
+    transition: transform 240ms ease;
+}
+
+#botao.valor-total::before {
+    transform: translateX(calc(100% + 4px));
+}
+
+#botao button {
+    position: relative;
+    z-index: 1;
+    min-height: clamp(76px, 10vh, 112px);
+    padding: 18px 24px;
+    border: 2px solid transparent;
+    border-radius: 14px;
+    background: transparent;
+    color: #53615c;
+    font: inherit;
+    font-size: clamp(16px, 1.5vw, 20px);
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 160ms ease, transform 160ms ease;
+}
+
+#botao button[aria-pressed="true"] {
+    color: var(--verde-escuro);
+}
+
+#botao button:hover {
+    color: var(--texto);
+}
+
+#botao button:active {
+    transform: scale(0.985);
+}
+
+#botao button p {
+    color: inherit;
+    line-height: 1.35;
+}
+
+#formulario {
+    display: flex;
+    width: 100%;
+    flex: 1;
+    flex-direction: column;
+}
+
+.campo {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    margin-bottom: 12px;
+}
+
+.campo label {
+    margin-bottom: 10px;
+    font-size: clamp(16px, 1.5vw, 20px);
+    line-height: 1.4;
+}
+
+.campo label h2 {
+    margin: 0;
+    font-size: clamp(18px, 2vw, 26px);
+    line-height: 1.4;
+    text-align: left;
+}
+
+.campo input {
+    width: 100%;
+    height: clamp(68px, 9vh, 88px);
+    padding: 0 22px;
+    border: 1px solid #adbfb9;
+    border-radius: 12px;
+    background: #ffffff;
+    color: var(--texto);
+    font: inherit;
+    font-size: clamp(18px, 1.6vw, 22px);
+    outline: none;
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.campo input::placeholder {
+    color: #9daba6;
+}
+
+.campo input:focus {
+    border-color: var(--verde);
+    box-shadow: 0 0 0 3px rgb(18 174 145 / 12%);
+}
+
+#formulario > p {
+    margin: 2px 0 18px;
+    color: var(--texto-suave);
+    font-size: clamp(14px, 1.2vw, 17px);
+    line-height: 1.45;
+}
+
+.botao-continuar {
+    width: 100%;
+    min-height: clamp(64px, 9vh, 82px);
+    margin-top: auto;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--verde);
+    color: #ffffff;
+    font: inherit;
+    font-size: clamp(17px, 1.5vw, 20px);
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.botao-continuar:hover {
+    background: var(--verde-escuro);
+}
+
+.botao-continuar:active {
+    transform: scale(0.985);
+}
+
+@media (max-width: 480px) {
+    body {
+        background: #f8fbf9;
+    }
+
+    body > main {
+        width: 100%;
+        min-height: 100vh;
+        margin: 0;
+        padding: 24px 20px 18px;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    #cabecario h1 {
+        font-size: 23px;
+    }
+
+    .botoes {
+        margin-top: 24px;
+    }
+
+    #botao button {
+        min-height: 58px;
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+
+    .campo input {
+        height: 58px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}

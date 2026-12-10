@@ -3,32 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Rendimento</title>
+    <link rel="stylesheet" href="../css/rendimento.css">
 </head>
 <body>
     <main>
         <header id="cabecario">
-            <!-- <a href="index.html" class="voltar" aria-label="Voltar para a página inicial">
+            <h2>Yoke Seguros</h2>
+            <a href="index.html" class="voltar" aria-label="Voltar para a página inicial">
                 <svg viewBox="0 0 24 24">
                     <path d="M19 12H5M12 19l-7-7 7-7"/>
                 </svg>
-            </a> -->
+            </a>
             <div class="paginacao">
-                    <span class="bolinha ativa"></span>
                     <span class="bolinha"></span>
+                    <span class="bolinha ativa"></span>
                     <span class="bolinha"></span>
             </div>
             <br>
-            <p>Passo 1 de 3</p>
+            
             <h1>Qual é o seu objetivo?</h1>
         </header>
 
        <section class="botoes">
-           <div id="botao">
-                <button>
+           <div id="botao" role="group" aria-label="Tipo de objetivo">
+                <button type="button" aria-pressed="true">
                     <p>Rendimento anual</p>
                 </button>
-                <button>
+                <button type="button" aria-pressed="false">
                     <p>Valor Total</p>
                 </button>
             </div>
@@ -36,11 +38,13 @@
 
         <section>
             <form id="formulario">
-                <label for="porcentagem">           
-                    <h2>Quanto voçê espera que seu dinheiro renda por ano</h2>
-                </label>
-
-                <input type="number" placeholder="Ex:10" min="1" max="100">
+                <div class="campo">
+                    <label for="porcentagem">           
+                        <h2>Quanto você espera que seu dinheiro renda por ano?</h2>
+                    </label>
+                    
+                    <input type="number" id="porcentagem" name="porcentagem" placeholder="Ex: 10" min="1" max="100" required>
+                </div>
 
                 <p>Ex: 10% ao ano é um bom rendimento parecido com o CDI hoje.</p>
 
@@ -50,5 +54,6 @@
             </form>
         </section>
     </main>
+    <script src="../js/rendimento.js"></script>
 </body>
 </html>
