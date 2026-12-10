@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    background: #f3f8f6;
+
+}
+
+.voltar {
+    position: absolute;
+    left: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    color: #10201c;
+    text-decoration: none;
+}
+
+.voltar svg {
+    width: 27px;
+    height: 27px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.cabeçalho {
+     h2 {
+        font-family: Montserrat, Helvetica, sans-serif;
+        text-align: center;
+        margin-top: 18px;
+        font-size: 40px;
+        
+
+    }
+}
+
+.paragrafo {
+    margin-top: 10px;
+    font-family: Montserrat, Helvetica, sans-serif;
+    text-align: center;
+    gap: 12px;
+    color: #64716d;
+    margin-left: 5px;
+
+}
+
+.titulo {
+    font-family: Montserrat, Helvetica, sans-serif;
+    text-align: center;
+    gap: 12px;
+    color: #10201c;
+    margin-top: 10px;
+}
+
+.botao-recomendações {
+    width: 50%;
+    min-width: 280px;
+    max-width: 380px;
+    height: 28px;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #125f03;
+    color: #080808;
+
+    font-size: 20px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s;
+
+}
+
+.imagem_sucessao img {
+    width: 30%;
+    max-width: 600px;
+    height: 280px;
+    display: block;
+    margin-inline: auto;
+    margin-top: 50px;
+    border-radius: 5px;
+}
+
+@media (max-width: 600px) {
+    .cabeçalho h2 {
+        font-size: 32px;
+    }
+
+    .imagem_sucessao img {
+        width: 80%;
+        margin-top: 30px;
+        height: 280px;
+    }
+
+    .botao-recomendações {
+        width: 80%;
+        margin-top: 30px;
+        font-size: 16px;
+    }
+}
+
