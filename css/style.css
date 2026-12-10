@@ -6,7 +6,7 @@
 }
 
 body {
-    background: #dedede;
+    background: #ffffff;
 
 }
 
@@ -45,7 +45,7 @@ header {
     flex-direction: column;
     align-items: center;
     background-color: white;
-    border: 1px solid white;
+    border: 1px solid #b3b8b6;
     width: 90%;
     max-width: 420px;
     border-radius: 8px;
@@ -69,7 +69,7 @@ a {
 }
 
 .card:hover {
-    border-color: #A2C0BA;
+    border-color: #252727;
 }
 
 .paginacao {
