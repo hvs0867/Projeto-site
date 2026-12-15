@@ -50,13 +50,10 @@ body {
     justify-content: center;
     position: relative;
     margin-bottom: 55px;
+    margin-top: 25px;
 }
 
-.cabecalho h2 {
-    font-size: 21px;
-    font-weight: 600;
-    text-align: center;
-}
+
 
 .voltar {
     position: absolute;
