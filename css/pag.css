@@ -1,0 +1,286 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #b2b4b3;
+    color: #202020;
+    min-height: 100vh;
+}
+
+/* PÁGINA PRINCIPAL */
+
+.pagina {
+    width: 100%;
+    min-height: 100vh;
+    padding: 0;
+}
+
+/* ÁREA DE CONTEÚDO */
+
+.card {
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+
+    padding: 35px 8%;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+/* CABEÇALHO */
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 55px;
+}
+
+.cabecalho h2 {
+    font-size: 21px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.voltar {
+    position: absolute;
+    left: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    color: #202020;
+    text-decoration: none;
+}
+
+.voltar svg {
+    width: 27px;
+    height: 27px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* ETAPA E PROGRESSO */
+
+.etapa {
+    margin-bottom: 45px;
+}
+
+.etapa p {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+
+
+/* CONTEÚDO */
+
+.conteudo {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.conteudo h1 {
+    font-size: 32px;
+    line-height: 1.25;
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+/* FORMULÁRIO */
+
+#formulario {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 35px;
+}
+
+.campo label {
+    font-size: 17px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.campo input {
+    width: 100%;
+    height: 70px;
+    padding: 0 18px;
+
+    border: 2px solid #d7eae4;
+    border-radius: 12px;
+
+    background-color: transparent;
+
+    font-family: inherit;
+    font-size: 17px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.campo input::placeholder {
+    color: #b7c1bd;
+}
+
+.campo input:focus {
+    border-color: #12ae91;
+}
+
+/* AJUDA */
+
+.label-ajuda {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.ajuda {
+    flex-shrink: 0;
+
+    width: 22px;
+    height: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #12ae91;
+    border-radius: 50%;
+
+    color: #12ae91;
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: help;
+}
+
+/* ERROS */
+
+.mensagem-erro {
+    color: #c0392b;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+/* BOTÃO */
+
+.botao-continuar {
+    width: 100%;
+    height: 70px;
+
+    margin-top: 10px;
+
+    border: none;
+    border-radius: 12px;
+
+    background-color: #12ae91;
+    color: white;
+
+    font-size: 20px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.botao-continuar:hover {
+    background-color: #0e987e;
+}
+
+.botao-continuar:active {
+    transform: scale(0.98);
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .cartao {
+        padding: 30px 5%;
+    }
+
+    .conteudo h1 {
+        font-size: 29px;
+    }
+
+}
+
+/* CELULAR */
+
+@media (max-width: 480px) {
+
+    .cartao {
+        padding: 25px 20px;
+    }
+
+    .cabecalho {
+        margin-bottom: 40px;
+    }
+
+    .cabecalho h2 {
+        font-size: 19px;
+    }
+
+    .etapa {
+        margin-bottom: 38px;
+    }
+
+    .conteudo h1 {
+        font-size: 27px;
+        margin-bottom: 30px;
+    }
+
+    .quebra {
+        display: none;
+    }
+
+    .campo {
+        margin-bottom: 30px;
+    }
+
+    .campo label {
+        font-size: 16px;
+    }
+
+    .campo input {
+        height: 62px;
+        font-size: 16px;
+    }
+
+    .botao-continuar {
+        height: 65px;
+        font-size: 18px;
+    }
+
+}
