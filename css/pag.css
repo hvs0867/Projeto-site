@@ -19,6 +19,7 @@ body {
     position: relative;
 }
 
+
 .voltar {
     position: absolute;
     top: 17px;
@@ -49,6 +50,7 @@ body {
     font-size: 11px;
     line-height: 1.5;
     color: #626b73;
+    text-align: center;
 }
 
 .cabecalho p strong {

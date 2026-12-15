@@ -76,6 +76,6 @@ formulario.addEventListener("submit", function (event) {
     };
 
     sessionStorage.setItem("meuFuturoDados", JSON.stringify(dados));
-    window.location.href = "resultado.html";
+    window.location.href = "pag.html";
 
 });
