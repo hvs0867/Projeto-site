@@ -139,6 +139,61 @@ body > main {
     background: var(--verde-escuro);
 }
 
+@media (min-width: 769px) {
+    body > main {
+        padding: clamp(48px, 5vw, 72px);
+    }
+
+    #cabecario {
+        gap: 8px;
+    }
+
+    #cabecario h2 {
+        font-size: 15px;
+    }
+
+    #cabecario h1 {
+        font-size: clamp(36px, 3vw, 48px);
+    }
+
+    .voltar {
+        width: 46px;
+        height: 46px;
+    }
+
+    .voltar svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .formulario {
+        width: min(100%, 900px);
+        margin-top: 42px;
+        gap: 24px;
+    }
+
+    .campo {
+        gap: 10px;
+    }
+
+    .campo label {
+        font-size: 17px;
+    }
+
+    .campo input {
+        height: 58px;
+        border-radius: 10px;
+        padding: 0 18px;
+        font-size: 17px;
+    }
+
+    .botao-continuar {
+        min-height: 62px;
+        border-radius: 10px;
+        font-size: 18px;
+    }
+}
+
 @media (max-width: 600px) {
     body > main {
         padding: 24px 16px;

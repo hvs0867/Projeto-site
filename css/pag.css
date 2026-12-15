@@ -1,6 +1,4 @@
 
-/* CONFIGURAÇÕES GERAIS */
-
 * {
     margin: 0;
     padding: 0;
@@ -9,275 +7,409 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #b2b4b3;
-    color: #202020;
+    background-color: #f4f7f6;
+    color: #182333;
     min-height: 100vh;
 }
-
-/* PÁGINA PRINCIPAL */
-
-.pagina {
-    width: 100%;
-    min-height: 100vh;
-    padding: 0;
-}
-
-/* ÁREA DE CONTEÚDO */
-
-.card {
-    width: 100%;
-    max-width: none;
-    min-height: 100vh;
-
-    padding: 35px 8%;
-
-    background: transparent;
-    border: none;
-    border-radius: 0;
-    box-shadow: none;
-
-    display: flex;
-    flex-direction: column;
-}
-
-
 
 /* CABEÇALHO */
-
 .cabecalho {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    background-color: #f4f7f6;
+    padding: 18px 20px 14px;
     position: relative;
-    margin-bottom: 55px;
-    margin-top: 25px;
 }
-
-
 
 .voltar {
     position: absolute;
-    left: 0;
-
+    top: 17px;
+    left: 17px;
     display: flex;
     align-items: center;
-    justify-content: center;
-
-    width: 35px;
-    height: 35px;
-
-    color: #202020;
     text-decoration: none;
 }
 
 .voltar svg {
-    width: 27px;
-    height: 27px;
+    width: 18px;
+    height: 18px;
     fill: none;
-    stroke: currentColor;
-    stroke-width: 2.3;
+    stroke: #263442;
+    stroke-width: 2;
     stroke-linecap: round;
     stroke-linejoin: round;
 }
 
-/* ETAPA E PROGRESSO */
-
-.etapa {
-    margin-bottom: 45px;
-}
-
-.etapa p {
-    font-size: 17px;
-    margin-bottom: 12px;
-}
-
-
-
-/* CONTEÚDO */
-
-.conteudo {
-    width: 100%;
-    max-width: 1000px;
-    margin: 0 auto;
-}
-
-.conteudo h1 {
-    font-size: 32px;
-    line-height: 1.25;
-    font-weight: 700;
-    margin-bottom: 35px;
-}
-
-/* FORMULÁRIO */
-
-#formulario {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-}
-
-.campo {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    margin-bottom: 35px;
-}
-
-.campo label {
-    font-size: 17px;
-    line-height: 1.4;
-    margin-bottom: 12px;
-}
-
-.campo input {
-    width: 100%;
-    height: 70px;
-    padding: 0 18px;
-
-    border: 2px solid #d7eae4;
-    border-radius: 12px;
-
-    background-color: transparent;
-
-    font-family: inherit;
-    font-size: 17px;
-    outline: none;
-    transition: 0.2s;
-}
-
-.campo input::placeholder {
-    color: #b7c1bd;
-}
-
-.campo input:focus {
-    border-color: #12ae91;
-}
-
-/* AJUDA */
-
-.label-ajuda {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-}
-
-.ajuda {
-    flex-shrink: 0;
-
-    width: 22px;
-    height: 22px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    border: 2px solid #12ae91;
-    border-radius: 50%;
-
-    color: #12ae91;
+.cabecalho h1 {
     font-size: 15px;
+    text-align: center;
     font-weight: bold;
-
-    cursor: help;
+    margin-bottom: 25px;
 }
 
-/* ERROS */
+.cabecalho p {
+    font-size: 11px;
+    line-height: 1.5;
+    color: #626b73;
+}
 
-.mensagem-erro {
-    color: #c0392b;
-    font-size: 14px;
+.cabecalho p strong {
+    color: #252d35;
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    padding: 12px 16px 15px;
+}
+
+/* CARTÕES */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e8ebee;
+    border-radius: 11px;
+    padding: 13px 13px 10px;
     margin-bottom: 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.025);
+    position: relative;
 }
 
-/* BOTÃO */
+/* ETIQUETAS */
+.card h2 {
+    display: table;
+    font-size: 9px;
+    font-weight: bold;
+    color: #20c77a;
+    background-color: #e9fff3;
+    border-radius: 10px;
+    padding: 4px 8px;
+    margin-bottom: 8px;
+}
 
-.botao-continuar {
+/* TÍTULOS DOS PLANOS */
+.card h3 {
+    font-size: 14px;
+    color: #172438;
+    margin-bottom: 5px;
+}
+
+/* DESCRIÇÃO */
+.card > p {
+    font-size: 11px;
+    line-height: 1.4;
+    color: #68717a;
+    margin-bottom: 8px;
+}
+
+/* ÍCONES */
+.card img {
+    width: 17px;
+    height: 17px;
+    object-fit: contain;
+    background-color: #e9edef;
+    border-radius: 50%;
+    padding: 3px;
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+/* INFORMAÇÕES */
+.card h4 {
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 10px;
+    font-weight: normal;
+    color: #626b73;
+}
+
+.card img + h4 + p {
+    font-size: 11px;
+    color: #26313e;
+    font-weight: bold;
+    margin-left: 23px;
+    margin-top: 2px;
+    margin-bottom: 7px;
+}
+
+/* BOTÃO VER DETALHES */
+.card button {
     width: 100%;
-    height: 70px;
-
-    margin-top: 10px;
-
+    height: 33px;
     border: none;
-    border-radius: 12px;
-
-    background-color: #12ae91;
-    color: white;
-
-    font-size: 20px;
-    font-weight: 600;
-
+    border-radius: 7px;
+    background-color: #e7eaed;
+    color: #172438;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 5px;
     cursor: pointer;
-    transition: 0.2s;
 }
 
-.botao-continuar:hover {
-    background-color: #0e987e;
+/* BOTÃO CONTRATAR */
+main > button {
+    width: 100%;
+    height: 43px;
+    border: none;
+    border-radius: 9px;
+    background-color: #0b2945;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 6px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
 }
 
-.botao-continuar:active {
+/* EFEITO AO CLICAR */
+button:active {
     transform: scale(0.98);
 }
 
-/* TABLET */
 
-@media (max-width: 768px) {
+/* ==========================
+   RESPONSIVIDADE
+========================== */
 
-    .cartao {
-        padding: 30px 5%;
-    }
+/* CELULARES */
+@media screen and (max-width: 480px) {
 
-    .conteudo h1 {
-        font-size: 29px;
-    }
-
-}
-
-/* CELULAR */
-
-@media (max-width: 480px) {
-
-    .cartao {
-        padding: 25px 20px;
+    body {
+        width: 100%;
+        min-height: 100vh;
     }
 
     .cabecalho {
-        margin-bottom: 40px;
+        padding: 22px 18px 18px;
     }
 
-    .cabecalho h2 {
-        font-size: 19px;
-    }
-
-    .etapa {
-        margin-bottom: 38px;
-    }
-
-    .conteudo h1 {
-        font-size: 27px;
-        margin-bottom: 30px;
-    }
-
-    .quebra {
-        display: none;
-    }
-
-    .campo {
-        margin-bottom: 30px;
-    }
-
-    .campo label {
-        font-size: 16px;
-    }
-
-    .campo input {
-        height: 62px;
-        font-size: 16px;
-    }
-
-    .botao-continuar {
-        height: 65px;
+    .cabecalho h1 {
         font-size: 18px;
+        margin-bottom: 28px;
     }
 
+    .cabecalho p {
+        font-size: 14px;
+    }
+
+    main {
+        width: 100%;
+        padding: 16px 16px 22px;
+    }
+
+    .card {
+        width: 100%;
+        padding: 18px;
+        margin-bottom: 16px;
+        border-radius: 13px;
+    }
+
+    .card h2 {
+        font-size: 11px;
+        padding: 5px 9px;
+        margin-bottom: 10px;
+    }
+
+    .card h3 {
+        font-size: 18px;
+        margin-bottom: 7px;
+    }
+
+    .card > p {
+        font-size: 14px;
+        line-height: 1.5;
+        margin-bottom: 10px;
+    }
+
+    .card img {
+        width: 21px;
+        height: 21px;
+        padding: 4px;
+        margin-right: 7px;
+    }
+
+    .card h4 {
+        font-size: 13px;
+    }
+
+    .card img + h4 + p {
+        font-size: 14px;
+        margin-left: 28px;
+        margin-bottom: 9px;
+    }
+
+    .card button {
+        height: 46px;
+        font-size: 14px;
+    }
+
+    main > button {
+        height: 54px;
+        font-size: 15px;
+    }
+}
+
+/* TABLETS */
+@media screen and (min-width: 481px) and (max-width: 768px) {
+
+    .cabecalho {
+        padding: 22px 25px 18px;
+    }
+
+    .cabecalho h1 {
+        font-size: 17px;
+    }
+
+    .cabecalho p {
+        font-size: 13px;
+    }
+
+    main {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+
+    .card {
+        padding: 18px;
+        margin-bottom: 16px;
+    }
+
+    .card h3 {
+        font-size: 17px;
+    }
+
+    .card > p {
+        font-size: 13px;
+    }
+
+    .card h4 {
+        font-size: 12px;
+    }
+
+    .card button {
+        height: 40px;
+        font-size: 13px;
+    }
+
+    main > button {
+        height: 48px;
+        font-size: 14px;
+    }
+}
+
+/* COMPUTADORES */
+@media screen and (min-width: 769px) {
+
+    .cabecalho {
+        padding: 32px 40px 26px;
+    }
+
+    .voltar {
+        top: 29px;
+        left: 40px;
+    }
+
+    .voltar svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .cabecalho h1 {
+        font-size: 24px;
+        margin-bottom: 34px;
+    }
+
+    .cabecalho p {
+        font-size: 16px;
+    }
+
+    main {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 32px 24px 40px;
+    }
+
+    .card {
+        padding: 28px 30px 24px;
+        margin-bottom: 22px;
+        border-radius: 15px;
+    }
+
+    .card h2 {
+        font-size: 12px;
+        padding: 6px 11px;
+        margin-bottom: 12px;
+    }
+
+    .card h3 {
+        font-size: 22px;
+        margin-bottom: 8px;
+    }
+
+    .card > p {
+        font-size: 16px;
+        line-height: 1.5;
+        margin-bottom: 12px;
+    }
+
+    .card img {
+        width: 24px;
+        height: 24px;
+        padding: 4px;
+        margin-right: 8px;
+    }
+
+    .card h4 {
+        font-size: 15px;
+    }
+
+    .card img + h4 + p {
+        font-size: 16px;
+        margin-left: 32px;
+        margin-bottom: 10px;
+    }
+
+    .card button {
+        height: 50px;
+        font-size: 16px;
+        border-radius: 9px;
+        transition: background 0.3s;
+    }
+
+    .card button:hover {
+        background-color: #d8dde2;
+    }
+
+    main > button {
+        height: 58px;
+        font-size: 16px;
+        border-radius: 10px;
+        transition: background 0.3s;
+    }
+
+    main > button:hover {
+        background-color: #163d60;
+    }
+}
+
+/* TELAS MUITO PEQUENAS */
+@media screen and (max-width: 320px) {
+
+    .cabecalho h1 {
+        font-size: 16px;
+    }
+
+    .card {
+        padding: 13px;
+    }
+
+    .card h3 {
+        font-size: 16px;
+    }
+
+    .card > p {
+        font-size: 12px;
+    }
+
+    .card h4 {
+        font-size: 11px;
+    }
 }
